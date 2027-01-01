@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T15:57:18+08:00",
+  "updatedAt": "2027-01-01T16:19:22+08:00",
   "downloads": {
     "total": 21,
     "byRelease": {
@@ -212,6 +212,10 @@
     },
     {
       "date": "2026-12-31",
+      "downloads": 21
+    },
+    {
+      "date": "2027-01-01",
       "downloads": 21
     }
   ],
